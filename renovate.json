@@ -1,0 +1,16 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": ["config:best-practices"],
+    "rebaseWhen": "conflicted",
+    "automerge": true,
+    "platformAutomerge": true,
+    "timezone": "Europe/London",
+    "schedule": ["before 3am on Tuesday"],
+    "minimumReleaseAge": "3 days",
+    "packageRules": [
+        {
+            "matchUpdateTypes": ["digest"],
+            "automerge": true
+        }
+    ]
+}
